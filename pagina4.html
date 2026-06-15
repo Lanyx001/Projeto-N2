@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Psicóloga Magali N. Texeira </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-titulo">
+      <a href="index.html">
+        <img src="img/Logo_psicologia.png" alt="Logo do site" class="logo">
+    </a>
+    </div>
+
+  <h1>Magali N. Texeira</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="pagina2.html">Sobre Mim</a>
+    <a href="pagina3.html">Especialidades</a>
+    <a href="pagina4.html" class="ativo">Agendar</a>
+    <a href="pagina5.html">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section class="container">
+
+
+
+  <div class="box">
+        <form action="">
+            <fieldset>
+                <legend><h2>Fórmulário de Clientes</h2></legend>
+                <br>
+ -
+                <div class="inputBox">
+                    <input type="text" name="nome" id="nome" class="inputUser" required>
+                    <label for="nome" class="labelInput">Nome completo</label>
+                </div>
+                <br><br>
+
+                <div class="inputBox">
+                    <input type="text" name="email" id="email" class="inputUser" required>
+                    <label for="email" class="labelInput">Email</label>
+                </div>
+                <br><br>
+
+                <div class="inputBox">
+                    <input type="tel" name="telefone" id="telefone" class="inputUser" required>
+                    <label for="telefone" class="labelInput">Telefone</label>
+                </div>
+
+                <p>Especialidades:</p>
+                <input type="radio" id="feminino" name="genero" value="feminino" required>
+                <label for="feminino">Psicologia Organizacional </label>
+                <br>
+                <input type="radio" id="masculino" name="genero" value="masculino" required>
+                <label for="masculino">Terapia Cognitiva</label>
+                <br>
+                <input type="radio" id="outro" name="genero" value="outro" required>
+                <label for="outro">Terapia dos Esquemas para Casais</label>
+                <br><br>
+
+                <label for="data_nascimento"><b>Data da Consulta:</b></label>
+                <input type="date" name="data_consulta" id="data_consulta" required>
+                <br><br><br>
+
+                <form action="#" method="post">
+                  <label for="horario">Horário:</label>
+                    <input
+                      type="time"
+                      id="horario"
+                      name="horario"
+                      min="08:00"
+                      max="18:00"
+                      required
+    >
+
+
+</form>
+                <div>
+                <input type="submit" name="submit" id="submit">
+                </div>  
+            </fieldset>
+        </form>
+    </div>  
+  </section>
+</main>
+
+<footer>
+  <p>&copy; Todos os direitos reservados - Giulia e Kaylane UCB</p>
+</footer>
+
+</body>
+</html>
